@@ -2,4 +2,4 @@
 ##Status#
 Implemented via github into a development store, yet to go live.
 ##Description#
-Standard addon implementation on github repo.
+Standard addon (Chemo version) implementation on github repo.
