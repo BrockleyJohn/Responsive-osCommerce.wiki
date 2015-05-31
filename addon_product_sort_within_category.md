@@ -1,4 +1,3 @@
-#addon_product_sort_within_category
 ##Current status#
 Implemented via github into a development store that has yet to go live. Not yet bundled with install files from BS Gold or uploaded to addons.oscommerce.com
 ##Description#
