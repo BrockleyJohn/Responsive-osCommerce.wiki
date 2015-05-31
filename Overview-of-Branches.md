@@ -4,3 +4,5 @@ Many branches are bootstrap addons - either adapted from addons already publishe
 
 Addon Branches:
 - [addon_product_sort_within_category [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/addon_product_sort_within_category)
+- [family_categories [in development]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/family_categories)
+- [quantity_module [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/quantity_module)
