@@ -4,7 +4,7 @@ Many branches are bootstrap addons - either adapted from addons already publishe
 
 Addon Branches:
 - [cross_sell_addon [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/cross_sell_addon)
-- [family_categories [in development]](https://github.com/BrockleyJohn/Responsive-osCommerce- [addon_product_sort_within_category [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/addon_product_sort_within_category)
+- [family_categories [largely finished]](https://github.com/BrockleyJohn/Responsive-osCommerce- [addon_product_sort_within_category [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/addon_product_sort_within_category)
 /wiki/family_categories)
 - [header_tags_seo [finished but not tested directly]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/header_tags_seo)
 - [header_tags_seo_for_modular_product_info [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/header_tags_seo_for_modular_product_info)
