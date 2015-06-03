@@ -1,6 +1,6 @@
 [go to branch](https://github.com/BrockleyJohn/Responsive-osCommerce/tree/family_categories)
 ##Status#
-Nearly finished - stable. Bunched family listing in index.php done but with some alignment issues to resolve. Content module and admin categories done and tested, together with alternatie flat listing for index.php
+Nearly finished - stable. Bunched family listing in index.php done but with some alignment issues to resolve. Content module and admin categories done and tested, together with alternative flat listing for index.php
 ##Description#
 Intended to support a family of products which are closely related but stocked and priced individually e.g. the same cable in different lengths.
 
