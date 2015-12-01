@@ -12,5 +12,6 @@ Addon Branches:
 - [image_captions_addon [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/image_captions_addon)
 - [product_extra_fields [usable but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/product_extra_fields)
 - [quantity_module [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/quantity_module)
+- [tech_support [quick mod]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/tech_support)
 - [uk_postcode_shipping [in development]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/uk_postcode_shipping)
 - [ultimate_seo_urls [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/ultimate_seo_urls)
