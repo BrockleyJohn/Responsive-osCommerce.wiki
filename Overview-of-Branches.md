@@ -15,3 +15,5 @@ Addon Branches:
 - [tech_support [quick mod]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/tech_support)
 - [uk_postcode_shipping [in development]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/uk_postcode_shipping)
 - [ultimate_seo_urls [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/ultimate_seo_urls)
+
+[Cross-browser testing carried out with Browserstack](https://www.browserstack.com) ![Browserstack](http://sewebsites.net/images/browserstack-logo-header.png)
