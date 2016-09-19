@@ -21,7 +21,7 @@ Example of fraud checking info:
 Changes to 2 files: extra processing in the callback file, and additional language definitions to support it.
 
 ##Installation#
-The module file and its configuration variables are unchanged.
+The module file and its configuration variables are unchanged. However, there are new definitions in the language file. If you have previously changed the language file, reflect these edits in the new one before uploading.
 - If you are already running the standard module v2.2, you can overwrite the files and the additional processing will be run for the next Worldpay payment. 
-- In the unlikely event you are running an earlier version of the standard module, follow the update instructions in the following documentation. 
-- If you are installing now, follow the excellent documentation for how to configure: the installed module provides a link to it in your admin, for now it's here [on oscommerce.com](https://library.oscommerce.com/Package&en&worldpay&oscom23&hosted)
+- In the unlikely event you are running an earlier version of the standard module, it is important to visit the module configuration page to make sure new parameters are automatically installed in the database.
+- If you are installing for the first time, follow the excellent documentation for how to configure: the installed module provides a link to it in your admin, for now it's here [on oscommerce.com](https://library.oscommerce.com/Package&en&worldpay&oscom23&hosted)
