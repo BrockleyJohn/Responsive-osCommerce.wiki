@@ -10,10 +10,12 @@ The differences lie in the processing of shopper response and payment messages, 
 - when the transaction is authorised, the payment message is decoded and fraud checking results are added to the order status. This saves logging into Worldpay to check each transaction before fulfilling the order.
 
 Example of fraud checking info:
-CVV: Matched
-Postcode: Matched
-Address: Matched
-Country match: Matched
-3D secure: Authenticated 
+
+    CVV: Matched
+    Postcode: Matched
+    Address: Matched
+    Country match: Matched
+    3D secure: Authenticated 
+
 ##Contents#
 Changes to 2 files: extra processing in the callback file, and additional language definitions to support it.
