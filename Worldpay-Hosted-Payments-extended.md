@@ -3,7 +3,7 @@
 Live and in addons area.
 [go to support thread](http://forums.oscommerce.com/topic/410211-worldpay-hosted-payments-extended/)
 ##Description#
-This is a small enhancement to the official osC Worldpay Hosted Payments Module.
+This is a small enhancement to Version 2.2 of the official osC Worldpay Hosted Payments Module.
 
 The differences lie in the processing of shopper response and payment messages, to improve shopper experience and reduce admin overhead:
 - when the transaction is cancelled in Worldpay, the shopper is transferred back to the checkout payment page in osc
@@ -19,3 +19,9 @@ Example of fraud checking info:
 
 ##Contents#
 Changes to 2 files: extra processing in the callback file, and additional language definitions to support it.
+
+##Installation#
+The module file and its configuration variables are unchanged.
+- If you are already running the standard module v2.2, you can overwrite the files and the additional processing will be run for the next Worldpay payment. 
+- In the unlikely event you are running an earlier version of the standard module, follow the update instructions in the following documentation. 
+- If you are installing now, follow the excellent documentation for how to configure: the installed module provides a link to it in your admin, for now it's here [on oscommerce.com](https://library.oscommerce.com/Package&en&worldpay&oscom23&hosted)
