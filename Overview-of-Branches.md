@@ -2,6 +2,8 @@ This fork of gburton/Responsive-osCommerce should have all changes in branches.
 
 Many branches are bootstrap addons - either adapted from addons already published, or developed from scratch. Check this wiki for current status of the addon - they may be usable even though not yet uploaded to the addons section, as they could just be waiting for install / usage instructions and proper bundling and testing. If a released version exists, you should find a link to it.
 
+[PHP 7 Compatibility Changes](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/PHP-7-changes)
+
 Addon Branches:
 - [admin_copy_category [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/admin_copy_category)
 - [cross_sell_addon [finished but not bundled]](https://github.com/BrockleyJohn/Responsive-osCommerce/wiki/cross_sell_addon)
