@@ -8,10 +8,10 @@ It's not clear when this will be merged into core code and in the meantime, chan
 
 The following details let you work out the current status of that branch.
 
-Last check: 16/Oct/2016
+Last check: 25/Oct/2016 
 
-Against (gburton/master): Paypal App merge (11/Oct/2016)
+Against (gburton/master): PR #449 (17/Oct/2016)
 
 Status: clean to merge
 
-Comment: As well as merge conflicts to resolve, there were lots of php7 compatibility changes to apply (separate commit). Tested on clean install
+Comment: On last changes (for Paypal App): as well as merge conflicts to resolve, there were lots of new php7 compatibility changes to apply (separate commit). Tested on clean install
