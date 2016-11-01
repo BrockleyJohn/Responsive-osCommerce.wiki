@@ -1,6 +1,6 @@
 [go to branch](https://github.com/BrockleyJohn/Responsive-osCommerce/tree/addon_product_sort_within_category)
 ##Current status#
-Implemented via github into a development store that has yet to go live. Not yet bundled with install files from BS Gold or uploaded to addons.oscommerce.com
+Implemented via github into several live stores. Not yet bundled with install files from BS Gold or uploaded to addons.oscommerce.com
 ##Description#
 Addon that supports an admin-defined default sort order of products within a category. Supports different values for each category containing each product (implemented as attribute on products_to_categories).
 ##Contents#
