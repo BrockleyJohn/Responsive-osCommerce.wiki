@@ -8,9 +8,9 @@ It's not clear when this will be merged into core code and in the meantime, chan
 
 The following details let you work out the current status of that branch.
 
-Last check: 25/Oct/2016 
+Last check: 24/Nov/2016 
 
-Against (gburton/master): PR #449 (17/Oct/2016)
+Against (gburton/master): PR #457 (19/Nov/2016)
 
 Status: clean to merge
 
