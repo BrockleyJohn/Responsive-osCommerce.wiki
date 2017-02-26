@@ -4,14 +4,14 @@ It's not clear when this will be merged into core code and in the meantime, chan
 
 **Please note that every new set of conflicts needs a new branch, so where to get the latest keeps changing. Use the link below to find the current clean branch:**
 
-[see the branch here](https://github.com/BrockleyJohn/Responsive-osCommerce/tree/php7_compatibility_01)
+[see the branch here](https://github.com/BrockleyJohn/Responsive-osCommerce/tree/php_compatibility_02)
 
 The following details let you work out the current status of that branch.
 
-Last check: 7/Feb/2017 
+Last check: 26/Feb/2017 
 
-Against (gburton/master): PR #503 (4/Feb/2017)
+Against (gburton/master): PR #529 (20/Feb/2017)
 
 Status: clean to merge
 
-Comment: On last changes (for Paypal App): as well as merge conflicts to resolve, there were lots of new php7 compatibility changes to apply (separate commit). Tested on clean install
+Comment: Rebuilt in a single commit
