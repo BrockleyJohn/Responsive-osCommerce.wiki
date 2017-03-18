@@ -17,10 +17,10 @@ Example of fraud checking info:
     Country match: Matched
     3D secure: Authenticated 
 
-##Contents#
+## Contents
 Changes to 2 files: extra processing in the callback file, and additional language definitions to support it.
 
-##Installation#
+## Installation
 The module file and its configuration variables are unchanged. However, there are new definitions in the language file. If you have previously changed the language file, reflect these edits in the new one before uploading.
 - If you are already running the standard module v2.2, you can overwrite the files and the additional processing will be run for the next Worldpay payment. 
 - In the unlikely event you are running an earlier version of the standard module, it is important to visit the module configuration page to make sure new parameters are automatically installed in the database.
