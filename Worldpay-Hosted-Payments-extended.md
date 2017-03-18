@@ -1,8 +1,8 @@
 [go to branch](https://github.com/BrockleyJohn/Responsive-osCommerce/tree/worldpay_payments_extended)
-##Current status#
+## Current status
 Live and in addons area.
 [go to support thread](http://forums.oscommerce.com/topic/410211-worldpay-hosted-payments-extended/)
-##Description#
+## Description
 This is a small enhancement to Version 2.2 of the official osC Worldpay Hosted Payments Module.
 
 The differences lie in the processing of shopper response and payment messages, to improve shopper experience and reduce admin overhead:
