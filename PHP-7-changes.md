@@ -12,6 +12,6 @@ Last check: 5/May/2017
 
 Against (gburton/master): PR #538 (10/Apr/2017)
 
-Status: merge conflicts exist
+Status: merge conflicts exist (but they are just two redundant classes that have been deleted from the master branch)
 
 Comment: Rebuilt in a single commit
