@@ -8,10 +8,10 @@ It's not clear when this will be merged into core code and in the meantime, chan
 
 The following details let you work out the current status of that branch.
 
-Last check: 26/Feb/2017 
+Last check: 5/May/2017 
 
-Against (gburton/master): PR #529 (20/Feb/2017)
+Against (gburton/master): PR #538 (10/Apr/2017)
 
-Status: clean to merge
+Status: merge conflicts exist
 
 Comment: Rebuilt in a single commit
